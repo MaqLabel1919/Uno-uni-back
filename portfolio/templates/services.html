@@ -1,0 +1,25 @@
+{% extends "portfolio_base.html" %}
+
+{% block title %}
+Services - Portfolio
+{% endblock %}
+
+{% block content %}
+<h1>Servicios</h1>
+
+<p>
+    Conoce todos los servicios
+</p>
+
+<div>
+    <ul>
+        {% for servicio in servicios %}
+        <li>
+            
+                <b>{{ servicio.nombre }}: </b> {{ servicio.descripcion }}
+            
+        </li>
+        {% endfor %}
+    </ul>
+</div>
+{% endblock %}
